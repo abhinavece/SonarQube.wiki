@@ -10,4 +10,11 @@ _Once it will start running, then go to Eclipse project and do the following ste
 
 ### Run as => Maven Build => Add goals sonar:sonar => Apply => Run
 
-![Eclipse steps](https://content.screencast.com/users/sanjaywadhwa/folders/Jing/media/f8985aa3-61a7-4814-b150-e2b0b3840c3b/2017-06-01_1429.png)
+## STEP-1
+![Eclipse-Step-1](https://www.screencast.com/t/ai13O7Icc)
+
+## STEP-2
+![Eclipse-step-2](https://www.screencast.com/t/nqztUng6t)
+
+## STEP-3
+![Eclipse-step-3](https://www.screencast.com/t/T38RGJLi)
