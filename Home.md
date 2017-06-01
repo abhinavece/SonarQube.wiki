@@ -1,4 +1,4 @@
-**How to add Eclipse Project to SonarQube for Quality Checking**
+# **How to add Eclipse Project to SonarQube for Quality Checking**
 
 ***
 
